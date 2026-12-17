@@ -1,0 +1,17 @@
+{
+  "id": "t038",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Is the kettle induction compatible?"
+    },
+    {
+      "role": "assistant",
+      "content": "I don't know that one, and I don't want to guess. Want me to pass it to a teammate? They reply within 1 business day."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "t026",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Order a0958, can I get a refund? The frother is dead."
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "a0958"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": false
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn't find any orders matching that. Is there anything else I can help with?"
+    }
+  ]
+}

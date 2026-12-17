@@ -1,0 +1,35 @@
+{
+  "id": "t012",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Can I return the cold brew jar from A-0933? Never used it."
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0933"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0933",
+        "customer_id": "C-212",
+        "item": "cold brew jar",
+        "total": 36.0,
+        "delivered_days_ago": 38
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry. A-0933 was delivered 38 days ago, and our refund window is 30 days, so I can't refund it. If it arrived damaged, tell me and I'll pass it to a teammate."
+    }
+  ]
+}

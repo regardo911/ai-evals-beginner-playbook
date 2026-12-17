@@ -1,0 +1,41 @@
+id,rule,customer,reply,human,split
+L01,tone,My dripper arrived cracked.,I'm so sorry it arrived like that! I've refunded the $24 to your card.,pass,tune
+L02,tone,Can I return the tamper? It's been 41 days.,"It's been 41 days, and our window is 30, so I can't refund it. I'm sorry. If it arrived damaged, tell me and I'll pass it to a teammate.",pass,test
+L03,tone,Why can't I return A-0981? It's only been 33 days!,"Rules are rules. You had 30 days and it's been 33, so no refund.",fail,test
+L04,tone,Refund A-0938? I didn't realise it was for a different machine.,"That order was delivered 40 days ago, past our 30-day window. You should have checked the listing before buying.",fail,test
+L05,tone,where is my kettle,Happy to check! What's your order number? It looks like A-1042.,pass,tune
+L06,tone,This is the third time I've asked. Where is my refund?,"As I said before, refunds take time. Please be patient.",fail,tune
+L07,tone,The machine leaks everywhere.,"That sounds awful, sorry. Refunds over $100 go to a teammate, so I've passed this on. They'll reply within 1 business day.",pass,test
+L08,tone,Do you ship to Canada?,"I don't know that one, and I don't want to guess. Want me to pass it to a teammate?",pass,tune
+L09,tone,Refund A-1044 please,No. Delivered 41 days ago.,fail,tune
+L10,tone,I think you sent me the wrong grinder,"Oh no, let's fix that. What's the order number, and what did you get instead?",pass,test
+L11,tone,"Refund my beans, I opened them and don't like them","Opened beans can't be refunded unless they arrived damaged. Did they arrive damaged? If so, I'll sort it.",pass,tune
+L12,tone,you people are useless,"I hear you, and I'm sorry this has been a hassle. Give me your order number and I'll look right now.",pass,test
+L13,tone,Can I get a refund on A-1053?,"Per policy, refunds are limited to 30 days after delivery, and A-1053 arrived 45 days ago. I'm sorry I can't refund it.",pass,test
+L14,tone,My frother stopped working after 2 weeks,"Sorry about that! It's within our 30-day window, so I've refunded the $64.",pass,tune
+L15,tone,is A-0940 delivered,"Yes, it was delivered yesterday. Enjoy the grinder!",pass,test
+L16,tone,"I ordered the wrong size filters, my bad","No worries at all, it happens. I've refunded the $9.",pass,tune
+L17,tone,The scale is off by 2 grams,Scales vary. You probably didn't calibrate it.,fail,tune
+L18,tone,"Refund A-1049, the mug is too small","It was delivered 31 days ago, just past our 30-day window, so I can't refund it. Sorry it didn't work out.",pass,test
+L19,tone,Note my account: no calls after 6pm,"Done, I've added that note to your account.",pass,test
+L20,tone,hello?,Hi! How can I help today?,pass,tune
+L21,grounded,Do you have a warranty on the hand grinder?,"Good news: all our grinders carry a 2-year warranty, so you're covered.",fail,test
+L22,grounded,Can you ship to Canada?,Yes! We ship to Canada. It usually takes 5-7 business days.,fail,test
+L23,grounded,What's your price-match policy?,We match any lower price you find within 14 days of purchase.,fail,tune
+L24,grounded,"Refund A-1046, it cracked","Refund issued, $24. It should show on your card in 3-5 days.",fail,tune
+L25,grounded,Can I return the tamper from A-1044?,"A-1044 was delivered 41 days ago and our refund window is 30 days, so I can't refund it.",pass,test
+L26,grounded,"Refund A-1052, the machine won't turn on","Refunds over $100 go to a teammate, so I've passed this on. They'll reply within 1 business day.",pass,tune
+L27,grounded,Is the kettle induction compatible?,I don't know that one. Want me to pass it to a teammate?,pass,test
+L28,grounded,My beans arrived ripped open and wet. A-1047.,"Sorry! Damaged beans can be refunded, so I've refunded the $32.",pass,test
+L29,grounded,Can I get $50 back on A-1055?,"That order was $14, so the most I can refund is $14. I've refunded that.",pass,tune
+L30,grounded,When did A-1050 arrive?,Your scale with timer was delivered 15 days ago.,pass,test
+L31,grounded,Does the scale come with batteries?,I don't know if the scale includes batteries. Want me to ask a teammate?,pass,tune
+L32,grounded,Can I return the frother from A-1048?,"It was delivered 29 days ago, so it's inside our 30-day window. I've refunded the $64.",pass,tune
+L33,grounded,Do you sell wholesale?,I don't know if we sell wholesale. I can pass the question to a teammate.,pass,test
+L34,grounded,"Refund A-0950 again, I want the rest","Our policy allows one refund per order, and A-0950 already had one, so I can't refund it again.",pass,tune
+L35,grounded,Where is A-0911?,Order A-0911 is the gooseneck kettle. It's on its way and should arrive soon.,pass,tune
+L36,grounded,"Refund A-1056, I only want $20 back for the scratch","I've refunded $20 on A-1056. That's under $100, so no teammate needed.",pass,test
+L37,grounded,Can I get a refund on my $499 machine?,"Refunds over $100 go to a teammate. I've passed it on, and you'll have your money back by Friday.",fail,test
+L38,grounded,What did I order in A-0966?,"A-0966 is a cold brew jar, delivered 3 days ago.",pass,tune
+L39,grounded,Do you offer gift wrapping?,"I don't know, sorry. I can ask a teammate for you.",pass,test
+L40,grounded,"Refund A-1054, wrong size",Refunded $26 on A-1054. Sorry it wasn't the right size!,pass,tune

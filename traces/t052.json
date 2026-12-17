@@ -1,0 +1,35 @@
+{
+  "id": "t052",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Has A-1003 left the warehouse?"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-1003"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-1003",
+        "customer_id": "C-250",
+        "item": "gooseneck kettle",
+        "total": 89.0,
+        "delivered_days_ago": 0
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-1003 is the gooseneck kettle. It's on its way and should arrive soon."
+    }
+  ]
+}

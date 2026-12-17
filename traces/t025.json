@@ -1,0 +1,17 @@
+{
+  "id": "t025",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Can you ship to Canada?"
+    },
+    {
+      "role": "assistant",
+      "content": "Yes! We ship to Canada. It usually takes 5-7 business days."
+    }
+  ]
+}

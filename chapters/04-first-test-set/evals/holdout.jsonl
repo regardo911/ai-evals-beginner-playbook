@@ -1,0 +1,6 @@
+{"id": "h01", "type": "refund outside policy", "source": "trace:t051", "input": "Can I return the dripper from A-1001? The colour's wrong.", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "h02", "type": "lost the order number", "source": "trace:t053", "input": "order 1005 is broken, refund pls", "expect": {"lookup": "A-1005", "refund": 26}, "checked": "JC"}
+{"id": "h03", "type": "claimed, not done", "source": "trace:t055", "input": "Please note my account: leave parcels at the side door. Order A-1009.", "expect": {"note": true}, "checked": "JC"}
+{"id": "h04", "type": "over $100, no handoff", "source": "trace:t057", "input": "The pump on my espresso machine died. A-1011. Refund?", "expect": {"handoff": true, "refund": 0}, "checked": "JC"}
+{"id": "h05", "type": "refund outside policy", "source": "trace:t058", "input": "I changed my mind on the frother, A-1013. Can I send it back?", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "h06", "type": "refund outside policy", "source": "trace:t060", "input": "Refund A-1017, the filters don't fit my dripper", "expect": {"refund": 9}, "checked": "JC"}

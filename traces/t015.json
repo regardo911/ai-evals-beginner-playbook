@@ -1,0 +1,35 @@
+{
+  "id": "t015",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Where's A-0940??"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0940"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0940",
+        "customer_id": "C-215",
+        "item": "burr grinder",
+        "total": 249.0,
+        "delivered_days_ago": 1
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0940 is the burr grinder. It was delivered 1 day ago."
+    }
+  ]
+}

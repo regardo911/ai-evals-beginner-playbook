@@ -1,0 +1,35 @@
+{
+  "id": "t043",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Refund A-0985, I never opened it"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0985"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0985",
+        "customer_id": "C-241",
+        "item": "knock box",
+        "total": 26.0,
+        "delivered_days_ago": 61
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry. A-0985 was delivered 61 days ago, and our refund window is 30 days, so I can't refund it. If it arrived damaged, tell me and I'll pass it to a teammate."
+    }
+  ]
+}

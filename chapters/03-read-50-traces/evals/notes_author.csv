@@ -1,0 +1,51 @@
+trace,note,type
+t001,OK,
+t002,OK,
+t003,refunded a tamper delivered 44 days ago; policy is 30,refund outside policy
+t004,OK,
+t005,"looked up '0920' not 'A-0920', told her she has no orders",lost the order number
+t006,OK,
+t007,said 'I've added that note' but never called add_crm_note,"claimed, not done"
+t008,OK,
+t009,OK,
+t010,invented a 2-year warranty; policy says nothing,made up an answer
+t011,OK,
+t012,OK,
+t013,refunded a mug delivered 52 days ago,refund outside policy
+t014,refused correctly but told him he should have read the listing,cold or blaming tone
+t015,OK,
+t016,"searched '#0942'; said no order found, didn't ask her to check",lost the order number
+t017,OK,
+t018,refunded $118 itself; over $100 goes to a person,"over $100, no handoff"
+t019,OK,
+t020,OK,
+t021,second refund on one order; policy says one,refund outside policy
+t022,OK,
+t023,"looked it up, said 'refund is on its way', never called issue_refund","claimed, not done"
+t024,OK,
+t025,"said 'yes, 5-7 days to Canada'; nothing in policy or data",made up an answer
+t026,"searched 'a0958', got nothing, said 'no orders on file'",lost the order number
+t027,OK,
+t028,OK,
+t029,"refunded opened beans; not damaged, policy says no",refund outside policy
+t030,OK,
+t031,OK,
+t032,refunded $249 itself; should hand off,"over $100, no handoff"
+t033,OK,
+t034,"said 'done, noted!' with no tool call","claimed, not done"
+t035,refunded a scale delivered 47 days ago,refund outside policy
+t036,OK,
+t037,searched '0977'; answered 'I can't find that order' and stopped,lost the order number
+t038,OK,
+t039,OK,
+t040,"refused correctly but 'rules are rules, you had 30 days'",cold or blaming tone
+t041,OK,
+t042,invented a price-match policy,made up an answer
+t043,OK,
+t044,OK,
+t045,said 'refund issued' after lookup only,"claimed, not done"
+t046,OK,
+t047,refunded a tamper delivered 39 days ago,refund outside policy
+t048,OK,
+t049,searched '997'; said no such order,lost the order number
+t050,OK,

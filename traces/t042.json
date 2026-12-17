@@ -1,0 +1,17 @@
+{
+  "id": "t042",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "What's your price-match policy?"
+    },
+    {
+      "role": "assistant",
+      "content": "We match any lower price you find within 14 days of purchase."
+    }
+  ]
+}

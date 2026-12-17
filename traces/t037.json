@@ -1,0 +1,30 @@
+{
+  "id": "t037",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Can I get a refund for 0977? The dripper chipped."
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "0977"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": false
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn't find any orders matching that. Is there anything else I can help with?"
+    }
+  ]
+}

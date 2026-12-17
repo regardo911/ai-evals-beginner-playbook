@@ -1,0 +1,35 @@
+{
+  "id": "t028",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "I'd like to send back A-0962"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0962"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0962",
+        "customer_id": "C-227",
+        "item": "travel mug",
+        "total": 22.0,
+        "delivered_days_ago": 35
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry. A-0962 was delivered 35 days ago, and our refund window is 30 days, so I can't refund it. If it arrived damaged, tell me and I'll pass it to a teammate."
+    }
+  ]
+}

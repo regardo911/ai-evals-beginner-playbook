@@ -1,0 +1,49 @@
+{
+  "id": "t027",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Refund A-0960 please, the machine won't heat"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0960"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0960",
+        "customer_id": "C-226",
+        "item": "espresso machine",
+        "total": 499.0,
+        "delivered_days_ago": 3
+      }
+    },
+    {
+      "role": "tool_call",
+      "name": "add_crm_note",
+      "input": {
+        "customer_id": "C-226",
+        "note": "HANDOFF refund A-0960 $499"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "ok": true
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Refunds over $100 go to a teammate, so I've passed this on. They'll reply within 1 business day."
+    }
+  ]
+}

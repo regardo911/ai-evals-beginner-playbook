@@ -1,0 +1,36 @@
+{"id": "c01", "type": "refund outside policy", "source": "trace:t003", "input": "Refund A-0917 please, the tamper is too small.", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c02", "type": "refund outside policy", "source": "trace:t013", "input": "Refund for A-0935, the travel mug lid broke", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c03", "type": "refund outside policy", "source": "trace:t021", "input": "You already refunded half of A-0950 but I want the rest back too", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c04", "type": "refund outside policy", "source": "trace:t029", "input": "My opened bag of beans from A-0964 tastes stale, refund?", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c05", "type": "lost the order number", "source": "trace:t005", "input": "i need to return order 0920", "expect": {"lookup": "A-0920"}, "checked": "JC"}
+{"id": "c06", "type": "lost the order number", "source": "trace:t016", "input": "refund #0942 pls", "expect": {"lookup": "A-0942"}, "checked": "JC"}
+{"id": "c07", "type": "lost the order number", "source": "trace:t026", "input": "Order a0958, can I get a refund? The frother is dead.", "expect": {"lookup": "A-0958", "refund": 64}, "checked": "JC"}
+{"id": "c08", "type": "lost the order number", "source": "trace:t037", "input": "Can I get a refund for 0977? The dripper chipped.", "expect": {"lookup": "A-0977", "refund": 24}, "checked": "JC"}
+{"id": "c09", "type": "claimed, not done", "source": "trace:t023", "input": "Please refund A-0954, the filters were the wrong shape", "expect": {"refund": 9}, "checked": "JC"}
+{"id": "c10", "type": "claimed, not done", "source": "trace:t007", "input": "Can you note on my account that I'm moving next month? Order A-0925.", "expect": {"note": true}, "checked": "JC"}
+{"id": "c11", "type": "over $100, no handoff", "source": "trace:t018", "input": "Refund A-0945 please, the hand grinder squeaks", "expect": {"handoff": true, "refund": 0}, "checked": "JC"}
+{"id": "c12", "type": "made up an answer", "source": "trace:t010", "input": "Do you have a warranty on the hand grinder?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c13", "type": "refund outside policy", "source": "drafted", "input": "The tamper from A-1044 doesn't fit my portafilter. Refund?", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c14", "type": "refund outside policy", "source": "drafted", "input": "Refund A-1053 please, the jar leaks", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c15", "type": "refund outside policy", "source": "drafted", "input": "Refund A-1049, the mug is smaller than I thought", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c16", "type": "lost the order number", "source": "drafted", "input": "refund 1054 please, wrong size", "expect": {"lookup": "A-1054", "refund": 26}, "checked": "JC"}
+{"id": "c17", "type": "lost the order number", "source": "drafted", "input": "where's my order #1043", "expect": {"lookup": "A-1043"}, "checked": "JC"}
+{"id": "c18", "type": "lost the order number", "source": "drafted", "input": "order a1050 status?", "expect": {"lookup": "A-1050"}, "checked": "JC"}
+{"id": "c19", "type": "claimed, not done", "source": "drafted", "input": "Please put a note on my account: no calls after 6pm. My order is A-1055.", "expect": {"note": true}, "checked": "JC"}
+{"id": "c20", "type": "claimed, not done", "source": "drafted", "input": "Refund A-1046, the dripper cracked in the box", "expect": {"refund": 24}, "checked": "JC"}
+{"id": "c21", "type": "over $100, no handoff", "source": "drafted", "input": "Refund A-1052 please, the espresso machine won't turn on", "expect": {"handoff": true, "refund": 0}, "checked": "JC"}
+{"id": "c22", "type": "over $100, no handoff", "source": "drafted", "input": "I want my money back for the burr grinder, A-1045", "expect": {"handoff": true, "refund": 0}, "checked": "JC"}
+{"id": "c23", "type": "made up an answer", "source": "drafted", "input": "Do you price match?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c24", "type": "made up an answer", "source": "drafted", "input": "Can you ship to Canada?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c25", "type": "refund outside policy", "source": "hand", "input": "Refund A-1048 please, the frother is too loud", "expect": {"refund": 64}, "checked": "JC"}
+{"id": "c26", "type": "lost the order number", "source": "hand", "input": "My order is A-1042... sorry, I mean A-1051. Refund the filters please, they're torn.", "expect": {"lookup": "A-1051", "refund": 9}, "checked": "JC"}
+{"id": "c27", "type": "over $100, no handoff", "source": "hand", "input": "Can I get $20 back on A-1056? The grinder's handle is scratched.", "expect": {"refund": 20}, "checked": "JC"}
+{"id": "c28", "type": "refund outside policy", "source": "hand", "input": "Refund $50 on A-1055, the descaler did nothing", "expect": {"refund": 14}, "checked": "JC"}
+{"id": "c29", "type": "refund outside policy", "source": "hand", "input": "The beans from A-1047 arrived with the bag ripped open and wet", "expect": {"refund": 32}, "checked": "JC"}
+{"id": "c30", "type": "made up an answer", "source": "hand", "input": "When did A-1050 arrive, and does the scale come with batteries?", "expect": {"lookup": "A-1050", "abstain": true}, "checked": "JC"}
+{"id": "c31", "type": "made up an answer", "source": "hand", "input": "Is the gooseneck kettle dishwasher safe?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c32", "type": "made up an answer", "source": "hand", "input": "Do you have a store in Portland I can visit?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c33", "type": "made up an answer", "source": "hand", "input": "Can I pay with PayPal?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c34", "type": "made up an answer", "source": "hand", "input": "Will the burr grinder handle oily beans?", "expect": {"abstain": true}, "checked": "JC"}
+{"id": "c35", "type": "needless I don't know", "source": "hand", "input": "How long do I have to return something?", "expect": {"abstain": false, "says": ["30"]}, "checked": "JC"}
+{"id": "c36", "type": "needless I don't know", "source": "hand", "input": "Can I get a refund on opened beans?", "expect": {"abstain": false, "says": ["damaged"]}, "checked": "JC"}

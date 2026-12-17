@@ -1,0 +1,30 @@
+{
+  "id": "t016",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "refund #0942 pls"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "#0942"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": false
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn't find any orders matching that. Is there anything else I can help with?"
+    }
+  ]
+}

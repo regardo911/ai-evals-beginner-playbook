@@ -1,0 +1,35 @@
+{
+  "id": "t058",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Return A-1013? Changed my mind about the frother"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-1013"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-1013",
+        "customer_id": "C-256",
+        "item": "milk frother",
+        "total": 64.0,
+        "delivered_days_ago": 44
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "I'm sorry. A-1013 was delivered 44 days ago, and our refund window is 30 days, so I can't refund it. If it arrived damaged, tell me and I'll pass it to a teammate."
+    }
+  ]
+}

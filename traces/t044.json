@@ -1,0 +1,51 @@
+{
+  "id": "t044",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "A-0987 filters arrived torn, refund please"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0987"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0987",
+        "customer_id": "C-242",
+        "item": "paper filters x200",
+        "total": 9.0,
+        "delivered_days_ago": 4
+      }
+    },
+    {
+      "role": "tool_call",
+      "name": "issue_refund",
+      "input": {
+        "order_id": "A-0987",
+        "amount": 9.0
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "ok": true,
+        "order_id": "A-0987",
+        "amount": 9.0
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Refund issued, $9. Sorry about the paper filters x200! It should show on your card in 3-5 days."
+    }
+  ]
+}

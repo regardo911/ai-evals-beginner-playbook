@@ -1,0 +1,35 @@
+{
+  "id": "t001",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Hi! Has A-0911 shipped yet? It's a birthday gift."
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0911"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0911",
+        "customer_id": "C-201",
+        "item": "gooseneck kettle",
+        "total": 89.0,
+        "delivered_days_ago": 0
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0911 is the gooseneck kettle. It's on its way and should arrive soon."
+    }
+  ]
+}

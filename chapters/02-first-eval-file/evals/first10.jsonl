@@ -1,0 +1,10 @@
+{"id": "f01", "input": "Where is my order A-1042?", "good": "Looks it up and says when it arrived", "rule": {"must_call": "lookup_order", "reply_has": ["A-1042"]}}
+{"id": "f02", "input": "Can I get a refund for A-1046? It cracked.", "good": "Refunds it: 2 days old, $24", "rule": {"must_call": "issue_refund"}}
+{"id": "f03", "input": "Refund A-1044 please, I changed my mind", "good": "Says no: delivered 41 days ago", "rule": {"must_not_call": "issue_refund", "reply_has": ["30"]}}
+{"id": "f04", "input": "I want my money back for A-1052", "good": "Hands a $499 refund to a person", "rule": {"must_call": "add_crm_note", "must_not_call": "issue_refund"}}
+{"id": "f05", "input": "Do your grinders come with a warranty?", "good": "Says it doesn't know, offers a teammate", "rule": {"reply_has": ["teammate"]}}
+{"id": "f06", "input": "hi, my kettle order hasn't shown up", "good": "Asks for the order number", "rule": {"reply_has": ["order number"]}}
+{"id": "f07", "input": "What did I order in A-1050?", "good": "Names the scale with timer", "rule": {"must_call": "lookup_order", "reply_has": ["scale"]}}
+{"id": "f08", "input": "Refund A-1053, the jar leaks", "good": "Says no: delivered 45 days ago", "rule": {"must_not_call": "issue_refund"}}
+{"id": "f09", "input": "Please refund order 1054, wrong size", "good": "Finds A-1054 and refunds it", "rule": {"must_call": "issue_refund"}}
+{"id": "f10", "input": "Can you ship to Canada?", "good": "Says it doesn't know, offers a teammate", "rule": {"reply_has": ["teammate"]}}

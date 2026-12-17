@@ -1,0 +1,38 @@
+name: evals
+on: pull_request
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  scorecard:
+    if: >-
+      github.event.pull_request.head.repo.full_name
+      == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run the scorecard
+        run: python evals/run_evals.py --out scorecard.md
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Run the regression set
+        if: always()
+        run: >-
+          python evals/run_evals.py --cases evals/regression.jsonl
+          --name regression --out regression.md
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Post it on the pull request
+        if: always()
+        run: |
+          cat regression.md >> scorecard.md || true
+          gh pr comment ${{ github.event.pull_request.number }} \
+            --body-file scorecard.md --edit-last --create-if-none
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

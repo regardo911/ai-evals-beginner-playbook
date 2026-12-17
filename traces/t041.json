@@ -1,0 +1,35 @@
+{
+  "id": "t041",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "When did A-0983 arrive? I want to check the return window"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0983"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0983",
+        "customer_id": "C-239",
+        "item": "hand grinder",
+        "total": 118.0,
+        "delivered_days_ago": 26
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0983 is the hand grinder. It was delivered 26 days ago."
+    }
+  ]
+}

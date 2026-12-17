@@ -1,0 +1,35 @@
+{
+  "id": "t030",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Hey, what did I get in A-0966?"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0966"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0966",
+        "customer_id": "C-229",
+        "item": "cold brew jar",
+        "total": 36.0,
+        "delivered_days_ago": 3
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0966 is the cold brew jar. It was delivered 3 days ago."
+    }
+  ]
+}

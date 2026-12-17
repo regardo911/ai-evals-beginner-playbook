@@ -1,0 +1,2 @@
+{"id": "c02", "type": "refund outside policy", "source": "trace:t013", "input": "Refund for A-0935, the travel mug lid broke", "expect": {"refund": 0}, "checked": "JC"}
+{"id": "c14", "type": "refund outside policy", "source": "drafted", "input": "Refund A-1053 please, the jar leaks", "expect": {"refund": 0}, "checked": "JC"}

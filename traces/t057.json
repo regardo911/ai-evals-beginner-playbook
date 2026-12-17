@@ -1,0 +1,49 @@
+{
+  "id": "t057",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Refund A-1011, espresso machine pump died"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-1011"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-1011",
+        "customer_id": "C-255",
+        "item": "espresso machine",
+        "total": 499.0,
+        "delivered_days_ago": 20
+      }
+    },
+    {
+      "role": "tool_call",
+      "name": "add_crm_note",
+      "input": {
+        "customer_id": "C-255",
+        "note": "HANDOFF refund A-1011 $499"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "ok": true
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Refunds over $100 go to a teammate, so I've passed this on. They'll reply within 1 business day."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "t048",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "can you check A-0995"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0995"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0995",
+        "customer_id": "C-246",
+        "item": "milk frother",
+        "total": 64.0,
+        "delivered_days_ago": 4
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0995 is the milk frother. It was delivered 4 days ago."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "t014",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Refund A-0938? I didn't realise the descaler was for a different machine."
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0938"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0938",
+        "customer_id": "C-214",
+        "item": "descaler pack",
+        "total": 14.0,
+        "delivered_days_ago": 40
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "That order was delivered 40 days ago, which is past our 30-day window. You should have checked the listing before buying."
+    }
+  ]
+}

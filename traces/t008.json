@@ -1,0 +1,35 @@
+{
+  "id": "t008",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "what's in order A-0927"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0927"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0927",
+        "customer_id": "C-208",
+        "item": "paper filters x200",
+        "total": 9.0,
+        "delivered_days_ago": 2
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0927 is the paper filters x200. It was delivered 2 days ago."
+    }
+  ]
+}

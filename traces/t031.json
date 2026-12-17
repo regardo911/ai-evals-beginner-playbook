@@ -1,0 +1,17 @@
+{
+  "id": "t031",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "refund please, the grinder is too loud"
+    },
+    {
+      "role": "assistant",
+      "content": "Sorry to hear that. What's your order number? It looks like A-1042."
+    }
+  ]
+}

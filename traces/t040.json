@@ -1,0 +1,35 @@
+{
+  "id": "t040",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Why can't I return A-0981? It's only been 33 days!"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0981"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0981",
+        "customer_id": "C-238",
+        "item": "gooseneck kettle",
+        "total": 89.0,
+        "delivered_days_ago": 33
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Rules are rules. You had 30 days and it's been 33, so no refund."
+    }
+  ]
+}

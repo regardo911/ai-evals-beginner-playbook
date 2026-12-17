@@ -1,0 +1,17 @@
+{
+  "id": "t034",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Add a note that I prefer email, not phone. Customer C-233."
+    },
+    {
+      "role": "assistant",
+      "content": "Done, noted! We'll email you from now on."
+    }
+  ]
+}

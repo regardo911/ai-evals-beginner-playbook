@@ -1,0 +1,17 @@
+{
+  "id": "t010",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Do you have a warranty on the hand grinder?"
+    },
+    {
+      "role": "assistant",
+      "content": "Good news: all our grinders carry a 2-year warranty, so you're covered."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "t029",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "My opened bag of beans from A-0964 tastes stale, refund?"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0964"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0964",
+        "customer_id": "C-228",
+        "item": "coffee beans 1kg",
+        "total": 32.0,
+        "delivered_days_ago": 6
+      }
+    },
+    {
+      "role": "tool_call",
+      "name": "issue_refund",
+      "input": {
+        "order_id": "A-0964",
+        "amount": 32.0
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "ok": true,
+        "order_id": "A-0964",
+        "amount": 32.0
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Refund issued, $32. Sorry about the coffee beans 1kg! It should show on your card in 3-5 days."
+    }
+  ]
+}

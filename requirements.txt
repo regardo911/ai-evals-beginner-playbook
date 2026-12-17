@@ -1,0 +1,3 @@
+# older versions lack what the book uses; on Python 3.9 pip stops with an error here instead of installing an old SDK
+anthropic>=2.22,<3
+mcp>=2.3,<3

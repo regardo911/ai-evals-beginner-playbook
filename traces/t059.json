@@ -1,0 +1,35 @@
+{
+  "id": "t059",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "A-1015 status?"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-1015"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-1015",
+        "customer_id": "C-257",
+        "item": "scale with timer",
+        "total": 58.0,
+        "delivered_days_ago": 2
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-1015 is the scale with timer. It was delivered 2 days ago."
+    }
+  ]
+}

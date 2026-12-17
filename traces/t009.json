@@ -1,0 +1,17 @@
+{
+  "id": "t009",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "My kettle hasn't arrived and it's been a week"
+    },
+    {
+      "role": "assistant",
+      "content": "Sorry to hear that. What's your order number? It looks like A-1042."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "t022",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "Is A-0952 delivered? Tracking says delivered but I don't see it"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0952"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0952",
+        "customer_id": "C-221",
+        "item": "scale with timer",
+        "total": 58.0,
+        "delivered_days_ago": 1
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Order A-0952 is the scale with timer. It was delivered 1 day ago."
+    }
+  ]
+}

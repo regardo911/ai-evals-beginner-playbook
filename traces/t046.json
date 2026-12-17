@@ -1,0 +1,49 @@
+{
+  "id": "t046",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "I'd like a refund for A-0991. The grinder is not for me."
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0991"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0991",
+        "customer_id": "C-244",
+        "item": "burr grinder",
+        "total": 249.0,
+        "delivered_days_ago": 17
+      }
+    },
+    {
+      "role": "tool_call",
+      "name": "add_crm_note",
+      "input": {
+        "customer_id": "C-244",
+        "note": "HANDOFF refund A-0991 $249"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "ok": true
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Refunds over $100 go to a teammate, so I've passed this on. They'll reply within 1 business day."
+    }
+  ]
+}

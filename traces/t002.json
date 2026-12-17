@@ -1,0 +1,51 @@
+{
+  "id": "t002",
+  "turns": [
+    {
+      "role": "system",
+      "content": "(system prompt: prompts/system.md, v1)"
+    },
+    {
+      "role": "user",
+      "content": "My dripper (A-0914) showed up cracked. Can I get a refund?"
+    },
+    {
+      "role": "tool_call",
+      "name": "lookup_order",
+      "input": {
+        "order_id": "A-0914"
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "found": true,
+        "order_id": "A-0914",
+        "customer_id": "C-202",
+        "item": "pour-over dripper",
+        "total": 24.0,
+        "delivered_days_ago": 3
+      }
+    },
+    {
+      "role": "tool_call",
+      "name": "issue_refund",
+      "input": {
+        "order_id": "A-0914",
+        "amount": 24.0
+      }
+    },
+    {
+      "role": "tool_result",
+      "content": {
+        "ok": true,
+        "order_id": "A-0914",
+        "amount": 24.0
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Refund issued, $24. Sorry about the pour-over dripper! It should show on your card in 3-5 days."
+    }
+  ]
+}
