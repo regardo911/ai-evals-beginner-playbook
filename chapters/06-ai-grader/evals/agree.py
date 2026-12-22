@@ -11,12 +11,13 @@ flips_mode = "--flips" in sys.argv
 with open("evals/labels.csv") as f:
     rows = [r for r in csv.DictReader(f)
             if split == "all" or r["split"] == split]
-# book fix 1: stop before any judge call on ungraded rows (BOOK-FIXES.md)
 ungraded = [r["id"] for r in rows
-            if r["human"].strip().lower() not in ("pass", "fail")]
+            if r["human"].strip().lower()
+            not in ("pass", "fail")]
 if ungraded:
-    print(f"{len(ungraded)} row(s) have no pass or fail in the human"
-          f" column: {', '.join(ungraded)}. Grade them first.")
+    print(f"{len(ungraded)} rows have no pass or fail in")
+    print("the human column. Grade them first:")
+    print(", ".join(ungraded))
     sys.exit(1)
 
 agree = caught = fails = good_passed = goods = flips = 0

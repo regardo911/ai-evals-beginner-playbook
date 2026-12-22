@@ -112,7 +112,7 @@ Six of the 13 rows are your Chapter 3 failure types; Chapters 5 to 7 add the oth
 - A Claude API key, for the commands that hand back what the model did: the agent's replies, the scorecard, the judge's agreement numbers and the 3-model table. Your numbers come from your runs, billed to your key.
 - These run with no key and no network: `seed_db.py`, the refunds one-liner from Chapter 7, `evals/show_trace.py`, `evals/count.py`, `evals/negatives.py`, `evals/mcp_check.py`, `evals/leak_check.py`, and `evals/compare.py` on two runs you saved.
 
-`python -m unittest discover -s tests` checks those keyless outputs against the book's, plus the two fixes below and the Chapter 12 template. It copies your working folder, so run it in a fresh clone: after your Chapter 7 fix, its bug test fails. [BOOK-FIXES.md](BOOK-FIXES.md) lists the 2 places where this repo differs from the printed book.
+`python -m unittest discover -s tests` checks those keyless outputs against the book's, plus the Chapter 6 stop on ungraded rows, the Chapter 11 token count and the Chapter 12 template. It copies your working folder, so run it in a fresh clone: after your Chapter 7 fix, its bug test fails. [BOOK-FIXES.md](BOOK-FIXES.md) lists every place where this repo differs from the printed book. Right now there are none.
 
 ## Contributing
 

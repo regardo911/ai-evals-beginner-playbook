@@ -12,10 +12,12 @@ python evals/agree.py tune
 Run before you've graded, `agree.py` stops ahead of any judge call and names the rows still blank:
 
 ```
-20 row(s) have no pass or fail in the human column: L01, L05, L06, L08, L09, L11, L14, L16, L17, L20, L23, L24, L26, L29, L31, L32, L34, L35, L38, L40. Grade them first.
+20 rows have no pass or fail in
+the human column. Grade them first:
+L01, L05, L06, L08, L09, L11, L14, L16, L17, L20, L23, L24, L26, L29, L31, L32, L34, L35, L38, L40
 ```
 
-That stop is this repo's one change to the printed file ([BOOK-FIXES.md](../../BOOK-FIXES.md), Chapter 6). With every row graded, the same command hands back the judge's agreement numbers on your key: agreement, caught failures, and passed good answers, plus a reason for each miss. Tune on `tune` until it looks right, then:
+With every row graded, the same command hands back the judge's agreement numbers on your key: agreement, caught failures, and passed good answers, plus a reason for each miss. Tune on `tune` until it looks right, then:
 
 ```bash
 python evals/agree.py test

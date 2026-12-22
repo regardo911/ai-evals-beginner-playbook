@@ -23,7 +23,6 @@ def run_case(case, model, system):
         return run_agent(case["input"], model=model,
                          system=system)
     history, calls = [], []
-    # book fix 2: count every turn's tokens, not the last (BOOK-FIXES.md)
     used = {"input_tokens": 0, "output_tokens": 0}
     for text in case["turns"]:
         history.append({"role": "user", "content": text})

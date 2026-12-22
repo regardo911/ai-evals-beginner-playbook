@@ -142,16 +142,17 @@ class Shop(unittest.TestCase):
                              "import run_evals; print(run_evals.versions()[1])")
         self.assertEqual(got, "v3\n")
 
-    def test_fix1_agree_stops_on_ungraded_rows(self):
+    def test_agree_stops_on_ungraded_rows(self):
         self.overlay("06-ai-grader")
         r = self.run_py("evals/agree.py", "tune")
         self.assertEqual(r.returncode, 1)
         self.assertTrue(r.stdout.startswith(
-            "20 row(s) have no pass or fail in the human column: L01, "))
+            "20 rows have no pass or fail in\n"
+            "the human column. Grade them first:\nL01, "))
         # an attempted judge call would leave a traceback here
         self.assertEqual(r.stderr, "")
 
-    def test_fix2_run_case_counts_every_turn(self):
+    def test_run_case_counts_every_turn(self):
         self.overlay(*[p.name for p in sorted(CH.iterdir())
                        if "02" <= p.name[:2] <= "11"])
         probe = (

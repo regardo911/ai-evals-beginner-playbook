@@ -29,10 +29,10 @@ LEAK x01: 'allowed within 30 days of'
 
 ## What changed in the files
 
-- `evals/run_evals.py` is the full Chapter 12 listing plus the `run_case()` fix below. Its scorecard header names the app commit and the set version: `scorecard: system | app <your commit> | set v3`, then `35 cases x 3 runs`.
+- `evals/run_evals.py` is the full Chapter 12 listing. Its scorecard header names the app commit and the set version: `scorecard: system | app <your commit> | set v3`, then `35 cases x 3 runs`.
 - `evals/CHANGELOG.md` has v3 on top and the monthly refresh routine at the bottom, under v1, so the set version still reads v3. Put your own first date in the routine's heading.
 - `evals/cases.jsonl` is set v3: 35 cases, with c37 (the three-turn case) on one line and c02 and c14 moved to `evals/regression.jsonl`.
-- `run_case()` plays c37 turn by turn and adds up every turn's tokens, where the printed version keeps the last turn's only ([BOOK-FIXES.md](../../BOOK-FIXES.md), Chapter 11).
+- `run_case()` plays c37 turn by turn and adds up every turn's tokens, so the model table counts the whole conversation.
 - `agent.py` returns the whole conversation under `"messages"` and still routes `local/` models to Ollama. `compare_models.py` uses `run_case` too.
 - `.github/workflows/evals.yml` adds the regression run and posts both scorecards in one comment.
 
